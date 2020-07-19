@@ -1,0 +1,1 @@
+Detailed documentation of the framework can be found [here](https://danjotak.github.io/Subnautica-Survival-Framework/).
